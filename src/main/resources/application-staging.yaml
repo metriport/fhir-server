@@ -155,7 +155,7 @@ hapi:
     #      log_exceptions: true
     #      name: fhirtest.access
     #    max_binary_size: 104857600
-    max_page_size: 500
+    #    max_page_size: 500
     #    retain_cached_searches_mins: 60
     reuse_cached_search_results_millis: 0
     # tester:
